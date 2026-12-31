@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lucent</string>
+    <string name="app_name_spotify">Spotify</string>
+    <string name="app_name_lucent">Lucent</string>
+    <string name="widget_description">Customizable Lucent glass Now Playing widget</string>
+    <string name="widget_vinyl_label">Lucent Vinyl Record</string>
+    <string name="widget_vinyl_description">Vinyl disc record player with album label and tonearm</string>
+    <string name="widget_muji_label">Lucent MUJI CD</string>
+    <string name="widget_muji_description">Minimal MUJI CD style tactile player with controls</string>
+    <string name="widget_square_label">Lucent Square Vinyl</string>
+    <string name="widget_square_description">Compact 2x2 square vinyl record widget</string>
+    <string name="widget_stats_label">Lucent Listening Stats</string>
+    <string name="widget_stats_desc">Daily and weekly listening stats from stats.fm or local</string>
+    <string name="widget_quote_label">Lucent Music Quote</string>
+    <string name="widget_quote_desc">Display custom selected lyric quotes from any song</string>
+    <string name="widget_lyrics_label">Lucent Lyrics Preview</string>
+    <string name="widget_lyrics_desc">Live word-by-word shining lyrics on your home screen</string>
+    <string name="widget_recent_label">Lucent Recently Played</string>
+    <string name="widget_recent_desc">Your recently played tracks at a glance</string>
+    <string name="widget_playlist_label">Lucent Playlist Card</string>
+    <string name="widget_playlist_desc">Quick-launch card for any selected playlist</string>
+    <string name="widget_history_label">Lucent Listen History</string>
+    <string name="widget_history_desc">Live stream timeline of your listening history</string>
+    <string name="quick_tile_label">Play / Pause</string>
+    <string name="shortcut_search">Search</string>
+    <string name="shortcut_library">Your Library</string>
+    <string name="shortcut_stats">Listening Stats</string>
+
+    <!-- Notification, media session & quick settings tile -->
+    <string name="notification_channel_name">Spotify Playback</string>
+    <string name="notification_channel_desc">Shows currently playing track and lock screen controls</string>
+    <string name="notification_action_previous">Previous</string>
+    <string name="notification_action_next">Next</string>
+    <string name="notification_action_play">Play</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_like">Like</string>
+    <string name="notification_action_unlike">Unlike</string>
+    <string name="notification_action_add_favorite">Add Favorite</string>
+    <string name="notification_action_remove_favorite">Remove Favorite</string>
+    <string name="tile_state_playing">Playing</string>
+    <string name="tile_state_paused">Paused</string>
+
+    <!-- Widget accessibility descriptions -->
+    <string name="widget_cd_background">Lucent widget</string>
+    <string name="widget_cd_favorite">Favorite</string>
+    <string name="widget_cd_previous">Previous</string>
+    <string name="widget_cd_play_pause">Play or Pause</string>
+    <string name="widget_cd_next">Next</string>
+    <string name="widget_cd_prev_playlist">Open previous playlist</string>
+    <string name="widget_cd_open_playlist">Open playlist</string>
+    <string name="widget_cd_next_playlist">Open next playlist</string>
+    <string name="widget_cd_album_art">Album art</string>
+    <string name="widget_cd_vinyl">Vinyl record player</string>
+    <string name="widget_cd_muji_grille">Speaker grille</string>
+    <string name="widget_cd_playlist_root">Playlist card</string>
+
+    <!-- Widget configuration screen -->
+    <string name="widget_cfg_title">Customize Widget</string>
+    <string name="widget_cfg_subtitle">Pick layout, frosted theme, opacity &amp; controls</string>
+    <string name="widget_cfg_section_style">Widget Style</string>
+    <string name="widget_cfg_style_now_playing">Now Playing (Liquid Glass)</string>
+    <string name="widget_cfg_style_lyrics">Lyrics Preview (Live White Shine)</string>
+    <string name="widget_cfg_style_stats">Stats (Daily &amp; Weekly)</string>
+    <string name="widget_cfg_style_quote">Music Quote Card</string>
+    <string name="widget_cfg_style_recent">Recently Played</string>
+    <string name="widget_cfg_style_playlist">Playlist Card</string>
+    <string name="widget_cfg_style_history">Listening History</string>
+    <string name="widget_cfg_style_vinyl_wide">Vinyl Record (4x2)</string>
+    <string name="widget_cfg_style_vinyl_square">Compact Square Vinyl (2x2)</string>
+    <string name="widget_cfg_section_theme">Surface &amp; Theme</string>
+    <string name="widget_cfg_theme_follow_app">Follow App Liquid Glass</string>
+    <string name="widget_cfg_theme_frosted">Frosted Glass</string>
+    <string name="widget_cfg_theme_regular">Regular Refraction Glass</string>
+    <string name="widget_cfg_theme_dark">Dark Smoked Glass</string>
+    <string name="widget_cfg_theme_light">Frosted Light</string>
+    <string name="widget_cfg_theme_dynamic">Album Cover Hue</string>
+    <string name="widget_cfg_section_opacity">Glass Opacity</string>
+    <string name="widget_cfg_opacity_value">Opacity: %1$d%%</string>
+    <string name="widget_cfg_section_features">Widget Features</string>
+    <string name="widget_cfg_show_like">Show Star / Favorite button</string>
+    <string name="widget_cfg_show_lyrics">Show live synced lyric when playing</string>
+    <string name="widget_cfg_vinyl_art">Show album cover inside Vinyl center</string>
+    <string name="widget_cfg_section_stats">Stats Period</string>
+    <string name="widget_cfg_stats_daily">Daily stats</string>
+    <string name="widget_cfg_stats_weekly">Weekly stats</string>
+    <string name="widget_cfg_section_quote">Quote &amp; Song</string>
+    <string name="widget_cfg_quote_text_hint">Quote or lyric</string>
+    <string name="widget_cfg_quote_song_hint">Song title</string>
+    <string name="widget_cfg_quote_artist_hint">Artist</string>
+    <string name="widget_cfg_quote_cover_hint">Cover image URL (optional)</string>
+    <string name="widget_cfg_section_playlist">Playlist</string>
+    <string name="widget_cfg_playlist_hint">Playlist name</string>
+    <string name="widget_cfg_playlist_id_hint">Playlist ID (optional)</string>
+    <string name="widget_cfg_playlist_empty">Play or load playlists in Lucent to pick one here, or type a playlist name below.</string>
+    <string name="widget_cfg_apply">Apply Widget</string>
+</resources>

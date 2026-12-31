@@ -1,0 +1,32 @@
+# Rust build artifacts
+target/
+
+# Distribution & installer binaries (upload via GitHub Releases instead)
+dist/
+
+# Chrome extension generated ruleset cache
+extension/_metadata/
+
+# Android / Gradle build outputs & local SDK paths
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Compiled native shared libs (rebuilt by cargo build + llvm-strip)
+# Keep jniLibs tracked if you distribute pre-stripped libs, or uncomment below:
+# android/app/src/main/jniLibs/
+
+# Editor & OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
